@@ -24,3 +24,11 @@ env/
 instance/
 .DS_Store
 *.log
+
+```
+## Fragen zu `.gitignore`
+
+| Frage | Antwort |
+|---|---|
+| **Welche Dateien oder Ordner entstehen lokal automatisch und gehören nicht ins Repository?** | Zum Beispiel `__pycache__/`, `*.pyc`, `venv/`, `env/`, `*.log` und `.DS_Store`. Diese Dateien werden automatisch von Python, dem Betriebssystem oder anderen Tools erzeugt und können bei Bedarf neu erstellt werden. |
+| **Was kann passieren, wenn `.env` nicht in der `.gitignore` aufgeführt ist?** | Die `.env`-Datei kann versehentlich committed und auf GitHub/GitLab gepusht werden. Da sie oft Passwörter, API-Keys, Tokens oder andere Secrets enthält, können sensible Daten veröffentlicht werden. |
