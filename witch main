@@ -1,0 +1,19 @@
+* [33m23b8c08[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature/analytics[m[33m)[m feat(analytics): add dashboard views
+* [33m1b488ce[m feat(analytics): add event tracking
+* [33m7ac93a9[m feat(analytics): setup Google Analytics
+* [33m0c2cc71[m[33m ([m[1;32mmain[m[33m, [m[1;32mfeature/email-notifications[m[33m)[m feat(notifications): add email support
+*   [33m9ed1fc4[m Merge branch 'feature/payment-integration' merge branches
+[32m|[m[33m\[m  
+[32m|[m * [33mfe39887[m[33m ([m[1;32mfeature/payment-integration[m[33m)[m feat(payment): add payment integration
+* [33m|[m [33m84ca411[m docs: add main branch update
+[33m|[m[33m/[m  
+* [33m3249dde[m[33m ([m[1;31morigin/main[m[33m)[m feat(payment): add SSL certificate handling
+* [33mdae311d[m feat(payment): integrate Stripe API
+* [33m56320e9[m doku(readme): add new point to view the python version
+* [33m33313ec[m feat(prefs): add user preferences framework
+* [33m8fdd460[m docs: add installation instructions
+* [33mb8f4309[m[33m ([m[1;33mtag: [m[1;33mv1.1.0[m[33m)[m feat: add wishlist feature
+* [33m7a41bff[m[33m ([m[1;33mtag: [m[1;33mv1.0.0[m[33m, [m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m Doku(gitignore-begruendung): verzehlt wieso einige werte in .gitignore gehören
+* [33me90fb63[m Doku(gitignore-begruendung): verzehlt wieso einige werte in .gitignore gehören
+* [33m92fbd17[m chore(Repo): hochladen von Repo
+* [33m9a5d7c4[m chore(git): add gitignore
